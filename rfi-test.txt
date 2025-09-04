@@ -1,0 +1,4 @@
+<?php
+echo "RFI Test Successful!";
+phpinfo();
+?>
